@@ -10,7 +10,7 @@ Hecho por **Beatlink Colombia**.
 En [Releases](https://github.com/beatlinksocial-col/linkfx/releases/latest):
 
 - **Mac:** `LinkFX-Mac.dmg`. Ábrelo y arrastra LinkFX a Aplicaciones.
-- **Windows:** próximamente.
+- **Windows 10 y 11 (64 bits):** `LinkFX-Windows-setup.exe`. Se instala sin pedir permisos de administrador.
 
 ## Con rekordbox, Serato o Traktor
 
